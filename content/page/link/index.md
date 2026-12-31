@@ -34,7 +34,7 @@ links:
     website: https://leadership.dorahonor.me
     image: docsify.svg
 layout: 'links'
-slug: 'links'
+slug: 'link'
 menu:
     main: 
         weight: -50
