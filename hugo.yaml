@@ -1,4 +1,4 @@
-baseurl: https://hugo.dorahonor.me/
+baseurl: https://hugo.dorahonor.moe/
 languageCode: zh-cn
 theme: hugo-theme-stack
 title: mskk 的个人博客
@@ -51,7 +51,7 @@ services:
         shortname: "hugo-theme-stack"
     # GA Tracking ID
     googleAnalytics:
-        id:
+        id: ""
 
 pagination:
     pagerSize: 3
@@ -129,13 +129,13 @@ params:
 
         # Waline client configuration see: https://waline.js.org/en/reference/component.html
         waline:
-            serverURL: https://comment.dorahonor.me/
-            # serverURL1: https://comment.dorahonor.me/
-                # UI: https://commment.dorahonor.me/ui/
-            # serverURL2: https://vercel-waline.dorahonor.me/
-                # UI: https://vercel-waline.dorahonor.me/ui/
-            # serverURL3: https://waline.dorahonor.me/.netlify/functions/comment
-                # UI: https://waline.dorahonor.me/.netlify/functions/comment/ui/
+            serverURL: https://comment.dorahonor.moe/
+            # serverURL1: https://comment.dorahonor.moe/
+                # UI: https://commment.dorahonor.moe/ui/
+            # serverURL2: https://vercel-waline.dorahonor.moe/
+                # UI: https://vercel-waline.dorahonor.moe/ui/
+            # serverURL3: https://waline.dorahonor.moe/.netlify/functions/comment
+                # UI: https://waline.dorahonor.moe/.netlify/functions/comment/ui/
             lang: zh-CN
             pageview: false
             reaction: true
